@@ -4,6 +4,10 @@ Every blow is a word. Every fight is a song. Do not let the world go silent.
 
 A Yoruba-inspired mythic action game concept.
 
+## Creator: Ike Christopher Ugochukwu 
+Contact: chrisgraphics25@gmail.com 
+Tel: +2348116118571
+
 Explore the project's development materials in this repository:
 
 - Story Bible
